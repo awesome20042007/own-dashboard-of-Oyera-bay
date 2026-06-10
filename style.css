@@ -1,0 +1,92 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+nav{
+    background:#0d47a1;
+    padding:15px;
+    text-align:center;
+}
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 10px;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#ff9800;
+}
+.hero{
+    height:60vh;
+    background:#0d47a1;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+.card{
+    background:white;
+    padding:20px;margin:10px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,.2);
+}
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+}
+.cards .card{
+    flex:1;
+    min-width:200px;
+}
+form{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    max-width:600px;
+    margin:auto;
+}
+input,select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+button{
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:10px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+th,td{
+    border:1px solid #ddd;
+    padding:10px;
+}
+th{
+    background:#0d47a1;
+    color:white;
+}
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
